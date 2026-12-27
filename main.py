@@ -17,6 +17,7 @@ ENTRY = 'Ambitious plating: carbonised toast, chicken in its final form, and a j
 def main() -> None:
     assert 1 <= len(ENTRY) <= 180, "entry must be 1 to 180 characters"
     assert ENTRY.strip(), "entry must not be only white space"
+    assert "ninety decibels" in ENTRY and "carbonised toast" in ENTRY, "review must keep the applause and the toast"
     assert "\n" not in ENTRY, "entry must be one line"
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -28,4 +29,5 @@ def main() -> None:
 if __name__ == "__main__":
     main()
 
-# Revision: entry re-read once for timing; the last beat stays.
+# Final note: the detector applauds at ninety decibels because screaming
+# is the only review a ceiling critic can file.
